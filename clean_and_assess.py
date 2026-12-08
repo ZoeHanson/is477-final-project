@@ -1,14 +1,8 @@
-#!/usr/bin/env python3
-Notes:
-The raw folder must contain IMF raw data.csv, OECD Raw data.csv,
-World Bank Group Raw data.csv. Outputs only the three *_cleaned.csv files.
-Keep those raw CSVs outside the cleaned-data folder; they are needed only
-when re-running cleaning, not for analysis with the cleaned data.
-
-Missing values stay blank (never imputed); OECD has no reference year;
-World Bank gross enrollment ratios may correctly exceed 100; IMF 2025–2026
-may contain forecasts (confirm against IMF metadata); educational attainment
-and tertiary enrollment are NOT interchangeable measures.
+"""Notes:
+The raw folder must contain IMF raw data.csv, OECD Raw data.csv, World Bank Group Raw data.csv. Outputs only the three *_cleaned.csv files. 
+Keep those raw CSVs outside the cleaned-data folder; they are needed only when re-running cleaning, not for analysis with the cleaned data.
+Missing values stay blank (never imputed); OECD has no reference year; World Bank gross enrollment ratios may correctly exceed 100; IMF 2025–2026
+may contain forecasts (confirm against IMF metadata); educational attainment and tertiary enrollment are NOT interchangeable measures.
 """
 import argparse
 import csv
