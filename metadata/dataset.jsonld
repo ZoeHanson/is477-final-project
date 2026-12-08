@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Higher Education and Unemployment Across Countries",
+  "description": "Country-year data combining World Bank gross tertiary enrollment, IMF unemployment rates, and OECD educational attainment among adults ages 25–64. Enrollment and unemployment overlap from 2017 through 2025. OECD attainment was joined using a provisional 2023 label because the source extract has no reference-year column.",
+  "creator": {
+    "@type": "Organization",
+    "name": "University of Illinois Urbana-Champaign IS477 project team"
+  },
+  "url": "https://github.com/shafeez199/is477-final-project",
+  "temporalCoverage": "2017/2025",
+  "spatialCoverage": "Selected countries and reporting economies worldwide",
+  "keywords": [
+    "higher education",
+    "tertiary enrollment",
+    "educational attainment",
+    "unemployment"
+  ],
+  "variableMeasured": [
+    "Gross tertiary enrollment ratio",
+    "Unemployment rate",
+    "Highest educational attainment among adults ages 25–64"
+  ],
+  "isBasedOn": [
+    "https://data.imf.org/en/Datasets/WEO",
+    "https://www.oecd.org/en/data/indicators/adult-education-level.html",
+    "https://data.worldbank.org/indicator/SE.TER.ENRR"
+  ],
+  "usageInfo": "https://github.com/shafeez199/is477-final-project/blob/main/DATA_DOCUMENTATION.md",
+  "distribution": {
+    "@type": "DataDownload",
+    "encodingFormat": "text/csv",
+    "contentUrl": "https://raw.githubusercontent.com/shafeez199/is477-final-project/main/data/integrated/integrated_full.csv"
+  }
+}
